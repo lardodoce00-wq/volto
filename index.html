@@ -708,7 +708,7 @@ footer p{color:var(--muted);font-size:.88rem;max-width:52em;margin:6px auto}
        Vazio = envios mostram erro e NADA é registrado (nada é fingido).
      analyticsId: ID do Google Analytics 4 (G-XXXXXXX). Vazio = eventos
        ficam só no console/dataLayer desta página. */
-  var VOLTO_CONFIG = { formEndpoint: "https://formspree.io/f/maejyeer", analyticsId: "" };
+  var VOLTO_CONFIG = { formEndpoint: "https://formspree.io/f/maejyeer", analyticsId: "G-N6N0GG226Z" };
   var CONFIGURED = /^https:\/\/formspree\.io\/f\/[A-Za-z0-9]+$/.test(VOLTO_CONFIG.formEndpoint);
   if(!CONFIGURED){ document.getElementById('configbar').classList.add('show'); if(window.console) console.warn('[volto] formEndpoint não configurado — nenhum cadastro será gravado.'); }
 
